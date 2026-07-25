@@ -1,30 +1,30 @@
-<h1 align="center">Hi 👋, I'm Wesley Gabriel</h1>
+<h1 align="center">Olá 👋, eu sou Wesley Gabriel</h1>
 
 <h3 align="center">
-💻 Full Stack Developer • Python • AI • Automation • Next.js
+💻 Desenvolvedor Full Stack • Python • IA • Automações • Next.js
 </h3>
 
 <p align="center">
-I'm an Information Systems student from Brazil 🇧🇷 passionate about building AI-powered applications, SaaS platforms, automations and scalable web solutions.
+Estudante de Sistemas de Informação apaixonado por Inteligência Artificial, desenvolvimento web, automações e criação de plataformas SaaS.
 </p>
 
 ---
 
 <img align="right" height="180" src="https://media.giphy.com/media/ZVik7pBtu9dNS/giphy.gif"/>
 
-## 🚀 About Me
+## 🚀 Sobre mim
 
-- 🎓 Information Systems Student
-- 💻 Full Stack Developer
-- 🤖 Passionate about Artificial Intelligence
-- ⚡ Building SaaS Platforms & Automations
-- 🌐 Focused on Next.js, Python and Supabase
-- 🚀 Currently developing digital products and marketplaces
-- 📚 Always learning new technologies
+- 🎓 Estudante de Sistemas de Informação
+- 💻 Desenvolvedor Full Stack
+- 🤖 Apaixonado por Inteligência Artificial
+- ⚡ Desenvolvendo plataformas SaaS e automações
+- 🌐 Focado em Next.js, Python e Supabase
+- 🚀 Criando produtos digitais e marketplaces
+- 📚 Sempre aprendendo novas tecnologias
 
 ---
 
-## 🛠 Tech Stack
+## 🛠️ Tecnologias
 
 <p align="left">
 
@@ -45,20 +45,20 @@ I'm an Information Systems student from Brazil 🇧🇷 passionate about buildin
 
 ---
 
-## 📌 Current Focus
+## 🎯 Atualmente focado em
 
-- 🤖 Artificial Intelligence
-- 🧠 AI Agents
-- 🐍 Python Development
-- ⚛️ Next.js & React
+- 🤖 Inteligência Artificial
+- 🧠 Agentes de IA
+- 🐍 Desenvolvimento com Python
+- ⚛️ Next.js e React
 - ☁️ Supabase
 - 🗄️ PostgreSQL
-- 🚀 SaaS Development
-- 💳 Digital Marketplaces
+- 🚀 Desenvolvimento de SaaS
+- 💳 Marketplaces de serviços digitais
 
 ---
 
-## 🌎 Connect with Me
+## 🌎 Onde me encontrar
 
 <p align="left">
 
@@ -80,8 +80,8 @@ I'm an Information Systems student from Brazil 🇧🇷 passionate about buildin
 
 <div align="center">
 
-### 💜 Thanks for visiting my profile!
+### 💜 Obrigado por visitar meu perfil!
 
-*"Code. Learn. Build. Repeat."* 🚀
+**"Transformando ideias em soluções através da tecnologia."** 🚀
 
 </div>
