@@ -1,49 +1,113 @@
-<h2 data-importer="text" align="left">Hi 👋! My name is ... and I'm a ..., from ....</h2>
+<h1 align="center">Hi 👋, I'm Wesley Gabriel</h1>
 
-###
+<h3 align="center">
+💻 Full Stack Developer • Python • AI • Automation • Next.js
+</h3>
 
-<div data-importer="stats" align="center">
-  <img src="https://raw.githubusercontent.com/maurodesouza/maurodesouza/stats-output/stats.svg?hide_title=false&hide_rank=false&show_icons=true&include_all_commits=true&count_private=true&disable_animations=false&theme=dracula&locale=en&hide_border=false" height="150" alt="stats graph"  />
-  <img src="https://raw.githubusercontent.com/maurodesouza/maurodesouza/languages-output/languages.svg?locale=en&hide_title=false&layout=compact&card_width=320&langs_count=5&theme=dracula&hide_border=false" height="150" alt="languages graph"  />
+<p align="center">
+I'm a Systems Information student from Brazil 🇧🇷 passionate about building SaaS platforms, AI agents, automations and scalable web applications.
+</p>
+
+---
+
+<div align="center">
+
+<img height="170" src="https://github-readme-stats.vercel.app/api?username=gaab01&show_icons=true&theme=dracula&include_all_commits=true&count_private=true"/>
+
+<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=gaab01&layout=compact&langs_count=8&theme=dracula"/>
+
 </div>
 
-###
+---
 
-<img data-importer="image" align="right" height="150" src="https://i.imgflip.com/65efzo.gif"  />
+<img align="right" height="180" src="https://media.giphy.com/media/ZVik7pBtu9dNS/giphy.gif"/>
 
-###
+## 🚀 About Me
 
-<div data-importer="techs" align="left">
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" height="30" alt="javascript logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/typescript/typescript-original.svg" height="30" alt="typescript logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg" height="30" alt="react logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg" height="30" alt="html5 logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg" height="30" alt="css3 logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" height="30" alt="python logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/csharp/csharp-original.svg" height="30" alt="csharp logo"  />
+- 🎓 Information Systems Student
+- 🤖 AI & Automation Enthusiast
+- 💻 Full Stack Developer
+- 🌎 From Brazil 🇧🇷
+- 🚀 Currently building SaaS products and Digital Marketplaces
+- 📚 Always learning new technologies
+
+---
+
+## 🛠 Tech Stack
+
+<p align="left">
+
+<img src="https://skillicons.dev/icons?i=python" height="45"/>
+
+<img src="https://skillicons.dev/icons?i=javascript" height="45"/>
+
+<img src="https://skillicons.dev/icons?i=typescript" height="45"/>
+
+<img src="https://skillicons.dev/icons?i=react" height="45"/>
+
+<img src="https://skillicons.dev/icons?i=nextjs" height="45"/>
+
+<img src="https://skillicons.dev/icons?i=tailwind" height="45"/>
+
+<img src="https://skillicons.dev/icons?i=supabase" height="45"/>
+
+<img src="https://skillicons.dev/icons?i=postgres" height="45"/>
+
+<img src="https://skillicons.dev/icons?i=git" height="45"/>
+
+<img src="https://skillicons.dev/icons?i=github" height="45"/>
+
+<img src="https://skillicons.dev/icons?i=linux" height="45"/>
+
+<img src="https://skillicons.dev/icons?i=vscode" height="45"/>
+
+</p>
+
+---
+
+## 📌 Current Focus
+
+- 🤖 Artificial Intelligence
+- ⚡ AI Agents
+- 🐍 Python
+- 🌐 Next.js
+- ☁️ Supabase
+- 🗄 PostgreSQL
+- 🚀 SaaS Development
+- 💳 Digital Marketplace
+
+---
+
+## 📫 Connect with me
+
+<p align="left">
+
+<a href="https://linkedin.com/in/SEU-LINKEDIN" target="_blank">
+<img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"/>
+</a>
+
+<a href="https://instagram.com/SEUINSTAGRAM" target="_blank">
+<img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white"/>
+</a>
+
+<a href="mailto:SEUEMAIL@gmail.com">
+<img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white"/>
+</a>
+
+</p>
+
+---
+
+<div align="center">
+
+![](https://github-readme-streak-stats.herokuapp.com/?user=gaab01&theme=dracula)
+
 </div>
 
-###
+---
 
-<div data-importer="socials" align="left">
-  <img src="https://img.shields.io/static/v1?message=Youtube&logo=youtube&label=&color=FF0000&logoColor=white&labelColor=&style=for-the-badge" height="35" alt="youtube logo"  />
-  <img src="https://img.shields.io/static/v1?message=Instagram&logo=instagram&label=&color=E4405F&logoColor=white&labelColor=&style=for-the-badge" height="35" alt="instagram logo"  />
-  <img src="https://img.shields.io/static/v1?message=Twitch&logo=twitch&label=&color=9146FF&logoColor=white&labelColor=&style=for-the-badge" height="35" alt="twitch logo"  />
-  <img src="https://img.shields.io/static/v1?message=Discord&logo=discord&label=&color=7289DA&logoColor=white&labelColor=&style=for-the-badge" height="35" alt="discord logo"  />
-  <img src="https://img.shields.io/static/v1?message=Gmail&logo=gmail&label=&color=D14836&logoColor=white&labelColor=&style=for-the-badge" height="35" alt="gmail logo"  />
-  <img src="https://img.shields.io/static/v1?message=LinkedIn&logo=linkedin&label=&color=0077B5&logoColor=white&labelColor=&style=for-the-badge" height="35" alt="linkedin logo"  />
+<div align="center">
+
+![Snake animation](https://raw.githubusercontent.com/gaab01/gaab01/output/snake.svg)
+
 </div>
-
-###
-
-<br clear="both">
-
-<img data-importer="snake" src="https://raw.githubusercontent.com/maurodesouza/maurodesouza/snake-output/snake.svg" alt="Snake animation" />
-
-###
