@@ -82,6 +82,6 @@ Estudante de Sistemas de Informação apaixonado por Inteligência Artificial, d
 
 ### 💜 Obrigado por visitar meu perfil!
 
-**"Transformando ideias em soluções através da tecnologia."** 🚀
+**Transformando ideias em soluções através da tecnologia.** 🚀
 
 </div>
